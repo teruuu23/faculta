@@ -1,5 +1,5 @@
-def find_max(numbers):
-    return max(numbers)
+def find_min(numbers):
+    return min(numbers)
 
 if __name__ == "__main__":
     count = int(input("Enter number of elements: "))
@@ -8,4 +8,5 @@ if __name__ == "__main__":
         val = int(input(f"Element {i+1}: "))
         arr.append(val)
 
-    print("Max =", find_max(arr))
+    print("Min =", find_min(arr))
+
